@@ -38,14 +38,15 @@ description: "Peer-reviewed articles, working papers and book chapters by Omar H
 ## Democratic institutions and representation
 
 ::: {.pub}
-[News Cycles and Satisfaction with Democracy: How the Pandemic Short-Circuited Media Polarization](papers/news-cycles-democracy.qmd){.pub-title}<br>
-[With R. S. Foa and X. Romero-Vidal. *British Journal of Political Science*, 55, e49 (2025).]{.pub-meta}<br>
-[[DOI](https://doi.org/10.1017/S0007123424000395) [PDF](../files/papers/Hammoud-Gallego_Foa_Romero-Vidal_2025_BJPolS_News_Cycles.pdf)]{.pub-links}
+[Women Politicians' Networks Reduce the Gender Gap in Political Retention: Evidence from a Field Experiment and Elite Interviews](papers/women-politicians-networks.qmd){.pub-title}<br>
+[With K. Lawall, M. M. Pereira and D. Baron. *British Journal of Political Science*, 56, e66 (2026).]{.pub-meta}<br>
+[[DOI](https://doi.org/10.1017/S000712342610180X) [PDF](../files/papers/Lawall_Hammoud-Gallego_Pereira_Baron_2026_BJPolS_Womens_Networks.pdf) [Data](https://doi.org/10.7910/DVN/HXFTQT)]{.pub-links}
 :::
 
 ::: {.pub}
-[Women Politicians' Networks Reduce Gender Gap in Political Ambition: A Randomized Field Experiment]{.pub-title}<br>
-[With K. Lawall, M. Pereira and D. Baron. Accepted at the British Journal of Political Science.]{.pub-meta}
+[News Cycles and Satisfaction with Democracy: How the Pandemic Short-Circuited Media Polarization](papers/news-cycles-democracy.qmd){.pub-title}<br>
+[With R. S. Foa and X. Romero-Vidal. *British Journal of Political Science*, 55, e49 (2025).]{.pub-meta}<br>
+[[DOI](https://doi.org/10.1017/S0007123424000395) [PDF](../files/papers/Hammoud-Gallego_Foa_Romero-Vidal_2025_BJPolS_News_Cycles.pdf)]{.pub-links}
 :::
 
 ## Under review

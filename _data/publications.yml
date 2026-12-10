@@ -140,11 +140,33 @@ articles:
       contribute to discussions on affective polarization, the winner-loser gap in democratic evaluation, and media
       framing effects, highlighting the potential influence of depoliticized news coverage on democratic attitudes.
 
-forthcoming:
-  - title: "Women Politicians' Networks Reduce Gender Gap in Political Ambition: A Randomized Field Experiment"
-    with: "K. Lawall, M. Pereira and D. Baron"
-    note: "Accepted at the British Journal of Political Science"
+  - slug: women-politicians-networks
+    data: "https://doi.org/10.7910/DVN/HXFTQT"
+    data_label: "Replication data (Harvard Dataverse)"
+    description: "Field experiment with London's women councillors: an invitation to a cross-party peer support network raised re-election intentions by 10 points, narrowing the gender gap from 17 to 7 points."
+    title: "Women Politicians' Networks Reduce the Gender Gap in Political Retention: Evidence from a Field Experiment and Elite Interviews"
+    authors: ["Katharina Lawall", "Omar Hammoud-Gallego", "Miguel M. Pereira", "Denise Baron"]
+    journal: "British Journal of Political Science"
+    year: 2026
+    volume: "56"
+    pages: "e66"
+    doi: "10.1017/S000712342610180X"
+    licence: "CC BY 4.0"
+    pdf: "files/papers/Lawall_Hammoud-Gallego_Pereira_Baron_2026_BJPolS_Womens_Networks.pdf"
     theme: democracy
+    keywords: [women and politics, political networks, gender politics, political ambition, political retention, field experiment, local government, London]
+    abstract: >-
+      Once in office, women politicians are less likely to seek re-election. We argue that differential access to
+      support networks drives gender differences in political retention. In a field experiment with a civil society
+      organization, we test whether providing women councillors in the UK with access to a real network of women
+      councillors reduces the gender gap in political ambition. We find that women councillors exposed to the peer
+      network are 10 percentage points more likely to express interest in running for re-election. Semi-structured
+      interviews suggest that this effect is driven in part by shaping perceptions of isolation in office and peer
+      support. The effects do not spill over to progressive ambition. The study reveals that sustained change in
+      women's representation will require not only recruitment efforts but also reforms that promote the retention
+      of women in public office.
+
+forthcoming: []
 
 under_review:
   - title: "Migration Policy in Low State Capacity Contexts: Evidence from the Venezuelan Migration"

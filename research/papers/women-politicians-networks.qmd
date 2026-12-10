@@ -1,0 +1,82 @@
+---
+title: "Women Politicians’ Networks Reduce the Gender Gap in Political Retention: Evidence from a Field Experiment and Elite Interviews"
+description: "Field experiment with London's women councillors: an invitation to a cross-party peer support network raised re-election intentions by 10 points, narrowing the gender gap from 17 to 7 points."
+author:
+  - name:
+      given: "Katharina"
+      family: "Lawall"
+  - name:
+      given: "Omar"
+      family: "Hammoud-Gallego"
+  - name:
+      given: "Miguel M."
+      family: "Pereira"
+  - name:
+      given: "Denise"
+      family: "Baron"
+date: "2026"
+date-format: YYYY
+citation:
+  type: article-journal
+  issued: 2026
+  container-title: "British Journal of Political Science"
+  volume: "56"
+  page: "e66"
+  doi: "10.1017/S000712342610180X"
+  pdf-url: "https://www.omarhgallego.com/files/papers/Lawall_Hammoud-Gallego_Pereira_Baron_2026_BJPolS_Womens_Networks.pdf"
+google-scholar: true
+keywords: ["women and politics", "political networks", "gender politics", "political ambition", "political retention", "field experiment", "local government", "London"]
+include-in-header:
+  text: |
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ScholarlyArticle",
+      "headline": "Women Politicians' Networks Reduce the Gender Gap in Political Retention: Evidence from a Field Experiment and Elite Interviews",
+      "name": "Women Politicians' Networks Reduce the Gender Gap in Political Retention: Evidence from a Field Experiment and Elite Interviews",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Katharina Lawall"
+        },
+        {
+          "@type": "Person",
+          "name": "Omar Hammoud-Gallego",
+          "@id": "https://www.omarhgallego.com/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Miguel M. Pereira"
+        },
+        {
+          "@type": "Person",
+          "name": "Denise Baron"
+        }
+      ],
+      "datePublished": "2026",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "British Journal of Political Science"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.1017/S000712342610180X"
+      },
+      "sameAs": "https://doi.org/10.1017/S000712342610180X",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "keywords": "women and politics, political networks, gender politics, political ambition, political retention, field experiment, local government, London",
+      "abstract": "Once in office, women politicians are less likely to seek re-election. We argue that differential access to support networks drives gender differences in political retention. In a field experiment with a civil society organization, we test whether providing women councillors in the UK with access to a real network of women councillors reduces the gender gap in political ambition. We find that women councillors exposed to the peer network are 10 percentage points more likely to express interest in running for re-election. Semi-structured interviews suggest that this effect is driven in part by shaping perceptions of isolation in office and peer support. The effects do not spill over to progressive ambition. The study reveals that sustained change in women's representation will require not only recruitment efforts but also reforms that promote the retention of women in public office.",
+      "url": "https://www.omarhgallego.com/research/papers/women-politicians-networks.html"
+    }
+    </script>
+---
+::: {.paper-meta}
+*British Journal of Political Science*, 56, e66 (2026) · [Open access, CC BY 4.0]{.badge-oa}
+
+[Publisher version (DOI)](https://doi.org/10.1017/S000712342610180X) · [Download PDF](../../files/papers/Lawall_Hammoud-Gallego_Pereira_Baron_2026_BJPolS_Womens_Networks.pdf) · [Replication data (Harvard Dataverse)](https://doi.org/10.7910/DVN/HXFTQT)
+:::
+
+## Abstract
+
+Once in office, women politicians are less likely to seek re-election. We argue that differential access to support networks drives gender differences in political retention. In a field experiment with a civil society organization, we test whether providing women councillors in the UK with access to a real network of women councillors reduces the gender gap in political ambition. We find that women councillors exposed to the peer network are 10 percentage points more likely to express interest in running for re-election. Semi-structured interviews suggest that this effect is driven in part by shaping perceptions of isolation in office and peer support. The effects do not spill over to progressive ambition. The study reveals that sustained change in women's representation will require not only recruitment efforts but also reforms that promote the retention of women in public office.
