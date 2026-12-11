@@ -53,7 +53,7 @@ include-in-header:
 ::: {.paper-meta}
 *World Development*, 182, 106709 (2024) · [Open access, CC BY 4.0]{.badge-oa}
 
-[Publisher version (DOI)](https://doi.org/10.1016/j.worlddev.2024.106709) · [Download PDF](../../files/papers/Hammoud-Gallego_2024_World_Development_Visa_Restrictions.pdf)
+[Publisher version (DOI)](https://doi.org/10.1016/j.worlddev.2024.106709) · [Download PDF](../../files/papers/Hammoud-Gallego_2024_World_Development_Visa_Restrictions.pdf) · [Replication data (supplementary files, ScienceDirect)](https://www.sciencedirect.com/science/article/pii/S0305750X24001797#:~:text=Download-,all,-supplementary%20files%20included)
 :::
 
 ## Abstract

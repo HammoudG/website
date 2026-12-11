@@ -18,7 +18,7 @@ description: "Peer-reviewed articles, working papers and book chapters by Omar H
 ::: {.pub}
 [The Short-Term Effects of Visa Restrictions on Migrants' Legal Status and Well-Being: A Difference-in-Differences Approach on Venezuelan Displacement](papers/visa-restrictions-venezuela.qmd){.pub-title}<br>
 [*World Development*, 182, 106709 (2024).]{.pub-meta}<br>
-[[DOI](https://doi.org/10.1016/j.worlddev.2024.106709) [PDF](../files/papers/Hammoud-Gallego_2024_World_Development_Visa_Restrictions.pdf)]{.pub-links}
+[[DOI](https://doi.org/10.1016/j.worlddev.2024.106709) [PDF](../files/papers/Hammoud-Gallego_2024_World_Development_Visa_Restrictions.pdf) [Data](https://www.sciencedirect.com/science/article/pii/S0305750X24001797#:~:text=Download-,all,-supplementary%20files%20included)]{.pub-links}
 :::
 
 ::: {.pub}
@@ -46,7 +46,7 @@ description: "Peer-reviewed articles, working papers and book chapters by Omar H
 ::: {.pub}
 [News Cycles and Satisfaction with Democracy: How the Pandemic Short-Circuited Media Polarization](papers/news-cycles-democracy.qmd){.pub-title}<br>
 [With R. S. Foa and X. Romero-Vidal. *British Journal of Political Science*, 55, e49 (2025).]{.pub-meta}<br>
-[[DOI](https://doi.org/10.1017/S0007123424000395) [PDF](../files/papers/Hammoud-Gallego_Foa_Romero-Vidal_2025_BJPolS_News_Cycles.pdf)]{.pub-links}
+[[DOI](https://doi.org/10.1017/S0007123424000395) [PDF](../files/papers/Hammoud-Gallego_Foa_Romero-Vidal_2025_BJPolS_News_Cycles.pdf) [Data](https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/HL0NKK)]{.pub-links}
 :::
 
 ## Under review

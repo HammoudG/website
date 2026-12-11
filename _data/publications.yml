@@ -37,6 +37,8 @@ articles:
       discourses that ultimately enabled legislative change.
 
   - slug: visa-restrictions-venezuela
+    data: "https://www.sciencedirect.com/science/article/pii/S0305750X24001797#:~:text=Download-,all,-supplementary%20files%20included"
+    data_label: "Replication data (supplementary files, ScienceDirect)"
     description: "Difference-in-differences evidence from 85,000 surveyed migrants: visa restrictions in South America increased irregular entry and irregular status among Venezuelans."
     title: "The Short-Term Effects of Visa Restrictions on Migrants' Legal Status and Well-Being: A Difference-in-Differences Approach on Venezuelan Displacement"
     authors: ["Omar Hammoud-Gallego"]
@@ -116,6 +118,8 @@ articles:
       migration in the European Union.
 
   - slug: news-cycles-democracy
+    data: "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/HL0NKK"
+    data_label: "Replication data (Harvard Dataverse)"
     description: "Less partisan news during the UK pandemic coincided with higher satisfaction with democracy and narrower partisan gaps. Evidence from 201,144 survey respondents and 1.5 million newspaper tweets."
     title: "News Cycles and Satisfaction with Democracy: How the Pandemic Short-Circuited Media Polarization"
     authors: ["Omar Hammoud-Gallego", "Roberto Stefan Foa", "Xavier Romero-Vidal"]
