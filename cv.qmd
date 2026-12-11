@@ -3,11 +3,12 @@ title: "CV"
 description: "Curriculum vitae of Omar Hammoud-Gallego, Assistant Professor in Public Policy, Durham University."
 ---
 
-[Download the full CV (PDF, September 2026)](files/Hammoud-Gallego_CV.pdf)
+[Download the full CV (PDF, December 2026)](files/Hammoud-Gallego_CV.pdf)
 
 ## Appointments
 
 - **Assistant Professor in Public Policy**, School of Government and International Affairs, Durham University, 2024–present
+- Director, NINE Doctoral Training Partnership – Politics and International Relations, Durham University, 2026–present
 - Director, BA in Politics and International Relations, Durham University, 2025–2026
 - **Visiting Fellow**, Department of Government, London School of Economics, 2025–present
 - **Fellow in Political Science and Public Policy**, School of Public Policy, LSE, 2021–2024
