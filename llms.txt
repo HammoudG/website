@@ -11,6 +11,14 @@
 - Less partisan UK news coverage during the pandemic coincided with higher satisfaction with democracy and narrower partisan gaps (n = 201,144; 1.5m newspaper tweets): https://www.omarhgallego.com/research/papers/news-cycles-democracy.html
 - Inviting women councillors in London to join a cross-party peer support network raised their interest in standing for re-election by 10 percentage points, narrowing the gender gap from 17 to 7 points; no effect on ambition for higher office (pre-registered field experiment, 827 women councillors, plus elite interviews): https://www.omarhgallego.com/research/papers/women-politicians-networks.html
 
+## Data
+
+- APLA, Asylum Policies in Latin America database (19 countries, 1990–2020): https://github.com/HammoudG/APLA_Dataset
+- Replication data, "Symbolic Refugee Protection" (APSR 2023): https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/UUDOS0
+- Replication data, "The Short-Term Effects of Visa Restrictions" (World Development 2024), supplementary files: https://www.sciencedirect.com/science/article/pii/S0305750X24001797
+- Replication data, "News Cycles and Satisfaction with Democracy" (BJPolS 2025): https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/HL0NKK
+- Replication data, "Women Politicians' Networks" (BJPolS 2026): https://doi.org/10.7910/DVN/HXFTQT
+
 ## Public commentary
 
 - UK asylum policy: argues for allowing asylum seekers to work sooner, a UK–EU returns agreement in place of the Dublin Regulation, and expanded safe and legal routes, and against "symbolic" deterrence measures such as the Rwanda scheme and citizenship bans for irregular arrivals: https://www.omarhgallego.com/writing.html

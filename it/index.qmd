@@ -13,7 +13,7 @@ Le mie ricerche sulla migrazione si concentrano sull'America Latina, in particol
 
 In Europa ho analizzato, insieme a Patrick McGovern ed Eiko Thielemann, come Austria, Germania, Irlanda e Regno Unito abbiano introdotto misure che limitano la concorrenza dei lavoratori migranti extra-UE sul mercato del lavoro. Con Matilde Rosina conduco un progetto sulla migrazione in Italia, finanziato dalla British Academy.
 
-Le mie ricerche sulla democrazia si concentrano sulla soddisfazione per la democrazia, sull'ambizione politica e su quanto le istituzioni democratiche rappresentino i cittadini.
+Le mie ricerche sulla democrazia analizzano come i cittadini valutano le istituzioni democratiche e chi resta nelle cariche elettive. Collegando un sondaggio su oltre 200.000 persone nel Regno Unito a 1,5 milioni di tweet dei quotidiani britannici, abbiamo mostrato che il ciclo dell'informazione meno schierato degli anni della pandemia è coinciso con una maggiore soddisfazione per la democrazia e con divari tra elettorati di partiti diversi più ridotti ([*British Journal of Political Science*, 2025](../research/papers/news-cycles-democracy.qmd)). In un esperimento sul campo con le consigliere comunali di Londra, abbiamo mostrato che l'invito a entrare in una rete di sostegno tra pari, trasversale ai partiti, ha aumentato di 10 punti percentuali il loro interesse a ricandidarsi, riducendo il divario di genere nella permanenza in politica ([*British Journal of Political Science*, 2026](../research/papers/women-politicians-networks.qmd)).
 
 Sono Visiting Fellow presso il Department of Government della London School of Economics e Affiliated Fellow della Cattedra IDRC su Migrazione e Sfollamento dell'Universidad del Pacífico (Perù). Prima di arrivare a Durham sono stato Fellow in Political Science and Public Policy alla LSE, dove ho conseguito il dottorato. Ho lavorato con l'UNHCR in Colombia e con l'IFAD in Italia.
 
@@ -26,5 +26,6 @@ Sono Visiting Fellow presso il Department of Government della London School of E
 - Hammoud-Gallego, O. (2024). [The Short-Term Effects of Visa Restrictions on Migrants' Legal Status and Well-Being](../research/papers/visa-restrictions-venezuela.qmd). *World Development*, 182, 106709.
 - Hammoud-Gallego, O. (2022). [A Liberal Region in a World of Closed Borders? The Liberalization of Asylum Policies in Latin America, 1990–2020](../research/papers/liberal-region-asylum.qmd). *International Migration Review*, 56(1), 63–96.
 - Hammoud-Gallego, O., Foa, R. S. e Romero-Vidal, X. (2025). [News Cycles and Satisfaction with Democracy](../research/papers/news-cycles-democracy.qmd). *British Journal of Political Science*, 55, e49.
+- Lawall, K., Hammoud-Gallego, O., Pereira, M. M. e Baron, D. (2026). [Women Politicians' Networks Reduce the Gender Gap in Political Retention](../research/papers/women-politicians-networks.qmd). *British Journal of Political Science*, 56, e66.
 
 Tutte le pubblicazioni, con i PDF scaricabili, sono nella [pagina Research](../research/index.qmd) (in inglese).
