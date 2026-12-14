@@ -7,7 +7,7 @@ image: ../files/headshot.jpg
 include-in-header: ../_includes/hreflang.html
 ---
 
-Sono un *political and social data scientist* e Assistant Professor di Public Policy presso la School of Government and International Affairs dell'Università di Durham (Regno Unito). Studio come i governi elaborano le politiche migratorie e d'asilo, quali effetti hanno sulle persone a cui si rivolgono e in che misura le istituzioni democratiche rappresentano i cittadini.
+Sono un *political and social data scientist* e Assistant Professor di Public Policy presso la School of Government and International Affairs dell'Università di Durham (Regno Unito). Studio come i governi elaborano e attuano le politiche migratorie e d'asilo, come i migranti reagiscono a queste politiche e come funzionano le istituzioni democratiche.
 
 Le mie ricerche sulla migrazione si concentrano sull'America Latina, in particolare sulla migrazione forzata dal Venezuela, e sempre più sull'Europa e sul Regno Unito. Ho creato la banca dati APLA (*Asylum Policies in Latin America*), che codifica le leggi sull'asilo di 19 paesi latinoamericani tra il 1990 e il 2020, e ho mostrato che la regione ha liberalizzato la propria legislazione in materia di asilo mentre i paesi OCSE la rendevano più restrittiva. Ho inoltre studiato come l'introduzione dell'obbligo di visto per i cittadini venezuelani in Sud America abbia aumentato gli ingressi e i soggiorni irregolari.
 

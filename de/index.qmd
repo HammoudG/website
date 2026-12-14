@@ -7,7 +7,7 @@ image: ../files/headshot.jpg
 include-in-header: ../_includes/hreflang.html
 ---
 
-Ich bin *Political and Social Data Scientist* und Assistant Professor für Public Policy an der School of Government and International Affairs der Durham University (Vereinigtes Königreich). Ich untersuche, wie Regierungen Migrations- und Asylpolitik gestalten, welche Folgen diese Politik für die betroffenen Menschen hat und wie gut demokratische Institutionen die Bürgerinnen und Bürger repräsentieren.
+Ich bin *Political and Social Data Scientist* und Assistant Professor für Public Policy an der School of Government and International Affairs der Durham University (Vereinigtes Königreich). Ich untersuche, wie Regierungen Migrations- und Asylpolitik gestalten und umsetzen, wie Migrantinnen und Migranten darauf reagieren und wie demokratische Institutionen funktionieren.
 
 In einer vergleichenden Studie zu Deutschland, Österreich, Irland und dem Vereinigten Königreich haben wir gezeigt, dass alle vier Länder zwischen 1990 und 2020 ähnliche Maßnahmen eingeführt haben, die den Wettbewerb durch Arbeitskräfte aus Drittstaaten auf dem Arbeitsmarkt begrenzen: Vorrangprüfungen, Mindestgehalts- oder Qualifikationsanforderungen, die Bindung an den Arbeitgeber und Wartezeiten für Asylsuchende (mit Patrick McGovern und Eiko Thielemann).
 
