@@ -5,9 +5,12 @@
 2. Redirect pages for old Squarespace addresses (/news, /publications, ...):
    Quarto writes a JavaScript-only redirect. Add a canonical link and an instant
    meta refresh, which Google treats as a permanent redirect to the new page.
+3. Further old addresses listed in _data/redirects.txt: write a redirect page for
+   each, or, for PDFs, publish the current file at the old address.
 """
 import os
 import re
+import shutil
 from pathlib import Path
 from urllib.parse import urljoin
 
@@ -36,3 +39,42 @@ for page in out.rglob("index.html"):
     h = h.replace("<head>\n", "<head>\n" + tags, 1)
     h = h.replace("<body>\n</body>", f'<body>\n<p>This page has moved to <a href="{target}">{target}</a>.</p>\n</body>')
     page.write_text(h, encoding="utf-8")
+
+# 3. Old addresses listed in _data/redirects.txt
+PAGE = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirect</title>
+  <link rel="canonical" href="{t}">
+  <meta http-equiv="refresh" content="0; url={t}">
+</head>
+<body>
+<p>This page has moved to <a href="{t}">{t}</a>.</p>
+</body>
+</html>
+"""
+listing = Path(__file__).resolve().parents[1] / "_data/redirects.txt"
+for line in listing.read_text(encoding="utf-8").splitlines():
+    line = line.strip()
+    if not line or line.startswith("#"):
+        continue
+    old, new = (x.strip().strip("/") for x in line.split(" -> "))
+    source = out / new if new else out / "index.html"
+    if source.is_dir():
+        source = source / "index.html"
+    if not source.exists():
+        # A partial render (quarto preview) may not have built the target yet
+        if os.environ.get("QUARTO_PROJECT_RENDER_ALL"):
+            raise SystemExit(f"redirects.txt: target does not exist: /{new}")
+        continue
+    if old.lower().endswith(".pdf"):
+        dest = out / old
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, dest)
+    else:
+        dest = out / old / "index.html"
+        if dest.exists() and "<title>Redirect</title>" not in dest.read_text(encoding="utf-8"):
+            raise SystemExit(f"redirects.txt: /{old} is a real page, not an old address")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(PAGE.format(t=SITE + new), encoding="utf-8")

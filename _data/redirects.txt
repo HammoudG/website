@@ -1,0 +1,38 @@
+# Old Squarespace addresses and where they go now. Read by _scripts/postrender.py.
+# One per line:  old address -> new address   (spaces in the old address are fine)
+#
+# Pages get an instant redirect. PDFs cannot redirect on GitHub Pages, so the
+# current file is also published at the old address.
+
+# Pages
+/blo-and-opinion/lac-blog-2 -> /writing.html
+/blo-and-opinion/lac-blog-2-bk56k-j7956 -> /writing.html
+/blo-and-opinion/lac-blog-2-bk56k-j7956-m9exk -> /writing.html
+/blo-and-opinion/lac-blog-2-bk56k-j7956-m9exk-99gng -> /writing.html
+/blo-and-opinion/lac-blog-2-bk56k-j7956-m9exk-99gng-atgfg -> /writing.html
+/blo-and-opinion/lac-blog-2-bk56k-j7956-m9exk-99gng-atgfg-7cwjj -> /writing.html
+/blo-and-opinion/lac-blog-2-bk56k-j7956-m9exk-99gng-atgfg-7cwjj-x8l7w -> /writing.html
+/blo-and-opinion/lse-politics-blog-labour-4zpgs-wpbn6 -> /writing.html
+/blo-and-opinion/tag/Asylum -> /writing.html
+/blo-and-opinion/tag/European Union -> /writing.html
+/blo-and-opinion/tag/LSE Blog -> /writing.html
+/blo-and-opinion/tag/Labour -> /writing.html
+/blo-and-opinion/tag/London -> /writing.html
+/blo-and-opinion/tag/Migration Policy -> /writing.html
+/blo-and-opinion/tag/Venezuela -> /writing.html
+/blo-and-opinion/tag/local politics -> /writing.html
+/contact -> /
+/home -> /
+/news/event-one-3k7af -> /writing.html
+/news/event-one-3k7af-a7ybg -> /writing.html
+/news/event-one-3k7af-a7ybg-efxep -> /writing.html
+/news/event-one-3k7af-a7ybg-efxep-rtcxe -> /writing.html
+/news/event-one-3k7af-a7ybg-efxep-rtcxe-n3m6m-3y8e4 -> /writing.html
+/news/event-one-3k7af-a7ybg-efxep-rtcxe-n3m6m-3y8e4-c7j9m -> /writing.html
+/news/event-one-3k7af-a7ybg-efxep-rtcxe-n3m6m-dw662-9wn9j -> /writing.html
+/news/event-one-3k7af-a7ybg-efxep-rtcxe-n3m6m-dw662-9wn9j-6nt45-2crz2 -> /writing.html
+/news/event-one-3k7af-a7ybg-efxep-rtcxe-n3m6m-dw662-9wn9j-6nt45-2crz2-emp82 -> /writing.html
+
+# PDFs
+/s/APSR_Published_Version_Hammoud_Gallego.pdf -> /files/papers/Hammoud-Gallego_Freier_2023_APSR_Symbolic_Refugee_Protection.pdf
+/s/CV___September_2026.pdf -> /files/Hammoud-Gallego_CV.pdf

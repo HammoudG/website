@@ -46,4 +46,6 @@ To add a publication by hand: add an entry to `_data/publications.yml`, run `pyt
 
 ## Old Squarespace addresses already redirected
 
-`/blo-and-opinion` and `/news` → Writing & media; `/publications` → Research.
+`/blo-and-opinion` and `/news` → Writing & media; `/publications` → Research (set under `aliases:` in those pages).
+
+Individual old posts, tag pages, `/home`, `/contact` and two old PDF links are listed in `_data/redirects.txt`. Add a line there for any other old address Google Search Console reports as "Not found (404)".
